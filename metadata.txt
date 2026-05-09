@@ -1,0 +1,17 @@
+[general]
+name=Satellite Aligner
+qgisMinimumVersion=3.0
+description=Aligns road widths and building footprints to satellite imagery using OpenCV image processing.
+version=1.0.0
+author=OpenMaps
+email=info@openmaps.com
+about=This plugin aligns manually downloaded OSM/GeoJSON road and building data to satellite imagery. Features include automatic road width detection via image processing, road width buffering, building X/Y offset, rotation, and scaling.
+tracker=https://github.com/openmaps/satellite-aligner
+repository=https://github.com/openmaps/satellite-aligner
+hasProcessingProvider=no
+tags=alignment,satellite,road,building,offset,opencv
+homepage=https://github.com/openmaps/satellite-aligner
+category=Vector
+icon=icon.png
+experimental=False
+deprecated=False
